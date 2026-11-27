@@ -8,11 +8,15 @@
 
 Petals & Blooms presents a flower collection in a gallery with optimised WebP photos. It is a static site, so it loads fast and can be hosted anywhere.
 
+## Live demo
+
+[ahmedbadawix77x-gif.github.io/Flower-Shop](https://ahmedbadawix77x-gif.github.io/Flower-Shop/)
+
 ## Run it
 
 ```bash
-git clone https://github.com/ahmedbadawix77x-gif/Petals-and-Blooms.git
-cd Petals-and-Blooms
+git clone https://github.com/ahmedbadawix77x-gif/Flower-Shop.git
+cd Flower-Shop
 python -m http.server 8000     # then open http://localhost:8000
 ```
 
